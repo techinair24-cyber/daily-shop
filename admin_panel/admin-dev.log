@@ -1,0 +1,23 @@
+
+> daily-shop-admin@0.1.0 dev
+> next dev --hostname 0.0.0.0
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+- Environments: .env.local
+✓ Ready in 767ms
+
+ GET /api/payments/razorpay/order 200 in 176ms (next.js: 153ms, application-code: 23ms)
+ GET /api/payments/razorpay/order 200 in 8ms (next.js: 3ms, application-code: 4ms)
+ GET / 200 in 645ms (next.js: 160ms, application-code: 484ms)
+ GET /api/admin/products 200 in 280ms (next.js: 54ms, application-code: 225ms)
+ GET / 200 in 105ms (next.js: 20ms, application-code: 85ms)
+ GET /api/admin/products 200 in 201ms (next.js: 3ms, application-code: 198ms)
+ PATCH /api/admin/products 200 in 170ms (next.js: 2ms, application-code: 168ms)
+ GET /api/admin/products 200 in 136ms (next.js: 3ms, application-code: 133ms)
+ POST /api/notifications/order-update 500 in 4.1s (next.js: 1087ms, application-code: 3.1s)
+ POST /api/notifications/order-update 500 in 4ms (next.js: 1863µs, application-code: 2ms)
+ POST /api/notifications/order-update 500 in 5ms (next.js: 1881µs, application-code: 3ms)
+ POST /api/notifications/order-update 500 in 5ms (next.js: 1698µs, application-code: 4ms)
+✓ Compiled in 253ms

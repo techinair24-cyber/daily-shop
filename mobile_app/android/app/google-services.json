@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "474591254509",
+    "project_id": "daily-shop-11fe0",
+    "storage_bucket": "daily-shop-11fe0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474591254509:android:dbac540cc6de1577eeb9e4",
+        "android_client_info": {
+          "package_name": "com.dailyshop24.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "474591254509-dcaaj2p2716nkh1bks7qttfmomb2083j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dailyshop24.app",
+            "certificate_hash": "8a7e26640c9b94b45f649738a3bdff11421d0ab1"
+          }
+        },
+        {
+          "client_id": "474591254509-77gkd7o3k3nqgg9bphnbnd06n9rdju8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBigUuIAC9h_VFQt06OVAz-mxgX8FXoq70"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "474591254509-77gkd7o3k3nqgg9bphnbnd06n9rdju8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

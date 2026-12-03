@@ -1,0 +1,28 @@
+
+> daily-shop-admin@0.1.0 dev
+> next dev --hostname 0.0.0.0 --hostname 0.0.0.0
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+- Environments: .env.local
+✓ Ready in 522ms
+
+ GET / 200 in 427ms (next.js: 176ms, application-code: 251ms)
+ GET /api/admin/products 200 in 266ms (next.js: 54ms, application-code: 212ms)
+ GET /api/payments/razorpay/order 200 in 29ms (next.js: 25ms, application-code: 4ms)
+ GET /api/payments/razorpay/order 200 in 6ms (next.js: 3ms, application-code: 4ms)
+ GET / 200 in 48ms (next.js: 2ms, application-code: 45ms)
+ GET / 200 in 37ms (next.js: 3ms, application-code: 34ms)
+ GET /api/admin/products 200 in 523ms (next.js: 3ms, application-code: 520ms)
+ GET /api/payments/razorpay/order 200 in 7ms (next.js: 2ms, application-code: 4ms)
+ GET /api/payments/razorpay/order 200 in 5ms (next.js: 2ms, application-code: 3ms)
+ GET /api/payments/razorpay/order 200 in 5ms (next.js: 1785µs, application-code: 3ms)
+ GET /api/payments/razorpay/order 200 in 5ms (next.js: 1903µs, application-code: 3ms)
+ GET / 200 in 56ms (next.js: 5ms, application-code: 52ms)
+ GET /api/admin/products 200 in 198ms (next.js: 3ms, application-code: 195ms)
+ GET /api/payments/razorpay/order 200 in 40ms (next.js: 17ms, application-code: 23ms)
+ GET /api/payments/razorpay/order 200 in 14ms (next.js: 4ms, application-code: 10ms)
+ GET /api/payments/razorpay/order 200 in 15ms (next.js: 7ms, application-code: 9ms)
+ GET /api/payments/razorpay/order 200 in 34ms (next.js: 13ms, application-code: 21ms)
+ GET /api/payments/razorpay/order 200 in 24ms (next.js: 4ms, application-code: 19ms)

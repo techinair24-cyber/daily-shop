@@ -1,0 +1,25 @@
+
+> daily-shop-admin@0.1.0 dev
+> next dev --hostname 0.0.0.0
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+- Environments: .env.local
+✓ Ready in 661ms
+
+ POST /api/notifications/order-update 401 in 1331ms (next.js: 1316ms, application-code: 15ms)
+ GET / 200 in 1354ms (next.js: 208ms, application-code: 1146ms)
+ GET / 200 in 35ms (next.js: 4ms, application-code: 31ms)
+ GET / 200 in 71ms (next.js: 15ms, application-code: 57ms)
+✓ Compiled in 393ms
+✓ Compiled in 170ms
+✓ Compiled in 143ms
+✓ Compiled in 142ms
+✓ Compiled in 93ms
+✓ Compiled in 143ms
+✓ Compiled in 86ms
+✓ Compiled in 184ms
+✓ Compiled in 274ms
+✓ Compiled in 190ms
+✓ Compiled in 219ms
